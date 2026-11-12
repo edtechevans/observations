@@ -1,0 +1,60 @@
+{
+  "refresh_date": "2026-11-12",
+  "source_file": "Observation_final(Sheet1) (17).csv",
+  "source_raw_records": 900,
+  "update_date_from": "2026-11-06",
+  "update_date_through": "2026-11-12",
+  "previous_public_rows": 891,
+  "new_public_rows": 896,
+  "added": 5,
+  "updated": 9,
+  "unchanged": 4,
+  "recent_source_rows": 18,
+  "prior_to_cut_rows_preserved": true,
+  "older_source_records_not_imported": true,
+  "added_ids": [
+    "261106161823",
+    "261111091047",
+    "261111095524",
+    "261111114305",
+    "261112091618"
+  ],
+  "updated_ids": [
+    "261106130450",
+    "261106160126",
+    "261106160654",
+    "261106161220",
+    "261106161418",
+    "261106161628",
+    "261106162031",
+    "261106163711",
+    "261106164204"
+  ],
+  "new_responses_since_previous_publication": 13,
+  "audit": {
+    "2025-26": {
+      "observations": 535,
+      "faculty": 106,
+      "responses": 484,
+      "elementary": 342,
+      "secondary": 193,
+      "beginning": 192,
+      "middle": 272,
+      "end": 71,
+      "minDate": 20250811,
+      "maxDate": 20260513
+    },
+    "2026-27": {
+      "observations": 361,
+      "faculty": 109,
+      "responses": 292,
+      "elementary": 163,
+      "secondary": 198,
+      "beginning": 114,
+      "middle": 182,
+      "end": 65,
+      "minDate": 20260810,
+      "maxDate": 20261112
+    }
+  }
+}
