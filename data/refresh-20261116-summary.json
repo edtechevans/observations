@@ -1,0 +1,22 @@
+{
+  "refresh_date": "2026-11-16",
+  "source_window": {
+    "from": "2026-11-12",
+    "through": "2026-11-16"
+  },
+  "publication_scope": "aggregate_only",
+  "new_observations_in_source_window": 7,
+  "observations_by_date": {
+    "2026-11-12": 4,
+    "2026-11-13": 1,
+    "2026-11-14": 0,
+    "2026-11-15": 2,
+    "2026-11-16": 0
+  },
+  "observations_by_division": {
+    "Lower Elementary": 5,
+    "Upper Elementary": 2
+  },
+  "latest_observation_date": "2026-11-15",
+  "note": "No identifiable observation records or narratives have been published as part of this refresh. Full import requires authenticated storage and access."
+}
