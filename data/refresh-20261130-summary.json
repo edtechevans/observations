@@ -1,0 +1,57 @@
+{
+  "refresh_date": "2026-11-30",
+  "source_window": {
+    "from": "2026-11-12",
+    "through": "2026-11-30",
+    "inclusive": true
+  },
+  "publication_scope": "aggregate_only",
+  "school_year": "2026-27",
+  "baseline": {
+    "as_of": "2026-11-12",
+    "observations": 361,
+    "faculty": 109,
+    "responses": 292,
+    "elementary": 163,
+    "secondary": 198
+  },
+  "current": {
+    "observations": 426,
+    "faculty": 109,
+    "responses": 401,
+    "elementary": 201,
+    "secondary": 225,
+    "lower_elementary": 146,
+    "upper_elementary": 55,
+    "beginning": 129,
+    "middle": 216,
+    "end": 81,
+    "response_rate_pct": 94.1,
+    "latest_observation_date": "2026-11-30"
+  },
+  "change_vs_baseline": {
+    "observations": 65,
+    "responses": 109,
+    "elementary": 38,
+    "secondary": 27
+  },
+  "window": {
+    "observations": 64,
+    "observations_after_nov_12": 60,
+    "responses": 59,
+    "elementary": 39,
+    "secondary": 25
+  },
+  "historical": {
+    "school_year": "2025-26",
+    "observations": 535,
+    "responses": 484
+  },
+  "validation": {
+    "source_rows": 966,
+    "unique_source_ids": 966,
+    "included_rows": 961,
+    "excluded_rows": 5
+  },
+  "note": "Whole-school year-to-date aggregate snapshot, not filterable. Existing dashboard detail views retain their previously published November 12 data; use the local CSV import for full, current detail. No new identifiable observation records, emails, or narratives are published."
+}
