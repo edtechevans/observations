@@ -1813,7 +1813,7 @@ th{font-size:var(--text-2xs)!important;letter-spacing:.055em}
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
   <script>
-window.OBS_PUBLIC_DATA={"audit":{"2025-26":{"observations":535,"faculty":106,"responses":484,"elementary":342,"secondary":193,"beginning":192,"middle":272,"end":71,"minDate":20250811,"maxDate":20260513},"2026-27":{"observations":361,"faculty":109,"responses":292,"elementary":163,"secondary":198,"beginning":114,"middle":182,"end":65,"minDate":20260810,"maxDate":20261112}},"sourceRows":896};
+window.OBS_PUBLIC_DATA={"audit":{"2025-26":{"observations":535,"faculty":106,"responses":484,"elementary":342,"secondary":193,"beginning":192,"middle":272,"end":71,"minDate":20250811,"maxDate":20260513},"2026-27":{"observations":426,"faculty":109,"responses":401,"elementary":201,"secondary":225,"beginning":129,"middle":216,"end":81,"minDate":20260810,"maxDate":20261130}},"sourceRows":961};
 </script>
   <script>
 (() => {
@@ -2395,16 +2395,10 @@ window.OBS_PUBLIC_DATA={"audit":{"2025-26":{"observations":535,"faculty":106,"re
   }
 
   async function loadPublishedRows(){
-    const res=await fetch('./data/observations-full.csv?v=20261026-append-missing',{cache:'no-store'});
+    const res=await fetch('./data/observations-full.csv?v=20261130',{cache:'no-store'});
     if(!res.ok) throw new Error(`Dataset request failed: ${res.status}`);
     const text=await res.text();
-    const added=await fetch('./data/observations-20261026-additions.csv?v=20261112-from-nov06-verified',{cache:'no-store'});
-    if(!added.ok) throw new Error(`Recent observations request failed: ${added.status}`);
-    const extra=parseCsvText(await added.text());
-    const original=parseCsvText(text);
-    const known=new Set(original.map(r=>String(r.ID||'').trim()));
-    const appended=extra.filter(r=>{const id=String(r.ID||'').trim();if(!id||known.has(id))return false;known.add(id);return true;});
-    const normalized=normalizeRawRows(original.concat(appended));
+    const normalized=normalizeRawRows(parseCsvText(text));
     if(!normalized.length) throw new Error('Published observation dataset is empty');
     return normalized;
   }
