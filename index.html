@@ -1813,7 +1813,7 @@ th{font-size:var(--text-2xs)!important;letter-spacing:.055em}
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
   <script>
-window.OBS_PUBLIC_DATA={"audit":{"2025-26":{"observations":535,"faculty":106,"responses":484,"elementary":342,"secondary":193,"beginning":192,"middle":272,"end":71,"minDate":20250811,"maxDate":20260513},"2026-27":{"observations":426,"faculty":109,"responses":401,"elementary":201,"secondary":225,"beginning":129,"middle":216,"end":81,"minDate":20260810,"maxDate":20261130}},"sourceRows":961};
+window.OBS_PUBLIC_DATA={"audit":{"2025-26":{"observations":535,"faculty":106,"responses":484,"elementary":342,"secondary":193,"beginning":192,"middle":272,"end":71,"minDate":20250811,"maxDate":20260513},"2026-27":{"observations":435,"faculty":109,"responses":408,"elementary":202,"secondary":233,"beginning":132,"middle":220,"end":83,"minDate":20260810,"maxDate":20261203}},"sourceRows":970};
 </script>
   <script>
 (() => {
@@ -2395,7 +2395,7 @@ window.OBS_PUBLIC_DATA={"audit":{"2025-26":{"observations":535,"faculty":106,"re
   }
 
   async function loadPublishedRows(){
-    const res=await fetch('./data/observations-full.csv?v=20261130',{cache:'no-store'});
+    const res=await fetch('./data/observations-full.csv?v=20261204',{cache:'no-store'});
     if(!res.ok) throw new Error(`Dataset request failed: ${res.status}`);
     const text=await res.text();
     const normalized=normalizeRawRows(parseCsvText(text));
